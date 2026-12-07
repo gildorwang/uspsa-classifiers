@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T05:02:55+00:00",
+ "generated_at": "2026-12-07T15:01:14+00:00",
  "clubs": [
   {
    "code": "NW01",
@@ -2979,6 +2979,31 @@
    "name": "Port Townsend Practical Pistol (NW15)",
    "url": "https://uspsa.org/classifiers-by-club?action=show&club=NW15",
    "shots": [
+    {
+     "id": "99-10",
+     "date": "2026-12-05",
+     "match_url": "https://uspsa.org/match-results-details?index=73474"
+    },
+    {
+     "id": "26-05",
+     "date": "2026-12-05",
+     "match_url": "https://uspsa.org/match-results-details?index=73474"
+    },
+    {
+     "id": "26-04",
+     "date": "2026-12-05",
+     "match_url": "https://uspsa.org/match-results-details?index=73474"
+    },
+    {
+     "id": "21-01",
+     "date": "2026-12-05",
+     "match_url": "https://uspsa.org/match-results-details?index=73474"
+    },
+    {
+     "id": "24-08",
+     "date": "2026-12-05",
+     "match_url": "https://uspsa.org/match-results-details?index=73474"
+    },
     {
      "id": "26-03",
      "date": "2026-11-07",
