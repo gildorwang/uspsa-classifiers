@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:01:14+00:00",
+ "generated_at": "2026-12-15T01:34:06+00:00",
  "clubs": [
   {
    "code": "NW01",
@@ -2147,6 +2147,11 @@
    "name": "Custer Sportsmens Club (NW07)",
    "url": "https://uspsa.org/classifiers-by-club?action=show&club=NW07",
    "shots": [
+    {
+     "id": "24-04",
+     "date": "2026-12-06",
+     "match_url": "https://uspsa.org/match-results-details?index=73533"
+    },
     {
      "id": "22-04",
      "date": "2026-11-01",
