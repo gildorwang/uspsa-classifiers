@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:34:06+00:00",
+ "generated_at": "2026-12-17T15:01:34+00:00",
  "clubs": [
   {
    "code": "NW01",
@@ -3626,6 +3626,11 @@
    "name": "Evergreen Practical Shooting (NW16)",
    "url": "https://uspsa.org/classifiers-by-club?action=show&club=NW16",
    "shots": [
+    {
+     "id": "25-06",
+     "date": "2026-12-12",
+     "match_url": "https://uspsa.org/match-results-details?index=73644"
+    },
     {
      "id": "18-05",
      "date": "2026-11-14",
